@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+#navbar {
+  background-color: #111;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: red;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: rgb(230, 57, 70);
+}
+#navbar button {
+  background-color: rgb(230, 57, 70);
+  border: none;
+  border-radius: 5px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+#navbar button a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 120px); 
+  padding: 0 20px;
+}
+.contact-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 900px;
+  width: 100%;
+  background-color: black;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgb(126, 44, 44);
+  justify-content: center;
+  align-items: center;
+}
+.contact-image img {
+  width: 180px;
+  border-radius: 50%;
+  border: 3px solid red;
+  box-shadow: 0 0 10px rgba(230, 57, 70, 0.4);
+}
+.contact-text {
+  flex: 1 1 100%;
+  text-align: center;
+  margin: 10px 0;
+}
+.contact-text p {
+  font-size: 16px;
+  color: whitesmoke;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: auto;
+}
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+}
+.contact-form h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color:white;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: white;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  background-color:white;
+  border: 1px solid red;
+  border-radius: 5px;
+  color:white;
+  font-size: 15px;
+}
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: red;
+  background-color: black;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.checkbox input {
+  margin-right: 8px;
+}
+button[type="submit"] {
+  background-color: rgb(230, 57, 70);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  
+  width: 100%;
+}
+button[type="submit"]:hover {
+  background-color: red;
+}
+
+footer {
+  background-color: black;
+  color: rgb(194, 175, 175);
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  font-size: 14px;
+  border-top: 1px solid black;
+}
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-image img {
+    width: 140px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+}
